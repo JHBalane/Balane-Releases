@@ -6,18 +6,6 @@ Signed installers for macOS and setup files for Windows, straight from the devel
 
 [Get the apps](#get-the-apps) · [All versions](https://github.com/JHBalane/Balane-Releases/releases) · [Known bugs](https://www.balane.app/en/status) · [Support](https://www.balane.app/en/support)
 
-## Latest versions
-
-<!-- latest:start (written by tools/readme.mjs) -->
-
-- Dec 5, 2026: [NetMute 2.4.0](https://github.com/JHBalane/Balane-Releases/releases/tag/netmute-v2.4.0)
-- Nov 22, 2026: Balane Office with [Slides 1.0.4](https://github.com/JHBalane/Balane-Releases/releases/tag/balaneslides-v1.0.4), [Docs 1.0.4](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedocs-v1.0.4), [Dialog 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedialog-v1.0.3), [Sheets 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanesheets-v1.0.3), [Content Planner 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanecontent-v1.0.3), [Mail 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanemail-v1.0.3), [Reports 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanereports-v1.0.3), [Forms 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balaneforms-v1.0.3), [Paperwork 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanepaperwork-v1.0.3)
-- Nov 19, 2026: [FlowVisual 1.3.1](https://github.com/JHBalane/Balane-Releases/releases/tag/flowvisual-v1.3.1)
-- Nov 7, 2026: [Chessplosion 1.4.0](https://github.com/JHBalane/Balane-Releases/releases/tag/chessplosion-v1.4.0)
-- Oct 30, 2026: [BalaneDisk 0.2.2](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedisk-v0.2.2)
-
-<!-- latest:end -->
-
 ## Get the apps
 
 Each link gives you the newest version.
@@ -149,6 +137,18 @@ Office apps without an account. Your files stay on your device. The apps are an 
 <!-- apps:end -->
 
 More apps, also for iPhone, Android and the web, are on [balane.app](https://www.balane.app/en).
+
+## Latest versions
+
+<!-- latest:start (written by tools/readme.mjs) -->
+
+- Dec 5, 2026: [NetMute 2.4.0](https://github.com/JHBalane/Balane-Releases/releases/tag/netmute-v2.4.0)
+- Nov 22, 2026: Balane Office with [Slides 1.0.4](https://github.com/JHBalane/Balane-Releases/releases/tag/balaneslides-v1.0.4), [Docs 1.0.4](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedocs-v1.0.4), [Dialog 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedialog-v1.0.3), [Sheets 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanesheets-v1.0.3), [Content Planner 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanecontent-v1.0.3), [Mail 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanemail-v1.0.3), [Reports 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanereports-v1.0.3), [Forms 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balaneforms-v1.0.3), [Paperwork 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanepaperwork-v1.0.3)
+- Nov 19, 2026: [FlowVisual 1.3.1](https://github.com/JHBalane/Balane-Releases/releases/tag/flowvisual-v1.3.1)
+- Nov 7, 2026: [Chessplosion 1.4.0](https://github.com/JHBalane/Balane-Releases/releases/tag/chessplosion-v1.4.0)
+- Oct 30, 2026: [BalaneDisk 0.2.2](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedisk-v0.2.2)
+
+<!-- latest:end -->
 
 ## Updates
 
