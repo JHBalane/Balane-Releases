@@ -28,7 +28,7 @@ Nov 19, 2026 · [Files and German text](https://github.com/JHBalane/Balane-Relea
 - Double-click a project in Finder to open it, even if FlowVisual is not running yet.
 - Before you turn on the optional AI, FlowVisual shows what it sends to the service you chose.
 - New design, new app icon and nine languages.
-- This version is for the Mac. The newest setup file for Windows is [1.2.1](https://github.com/JHBalane/Balane-Releases/releases/tag/flowvisual-v1.2.1).
+- This version is for the Mac. On Windows, get FlowVisual from the [Microsoft Store](https://apps.microsoft.com/detail/9p7rdkc5dw4x).
 
 ### 1.2.1
 
