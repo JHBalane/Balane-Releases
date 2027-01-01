@@ -25,8 +25,8 @@ Each download link gives you the newest version. Click the name of an app to see
 <tr>
 <td width="56"><img src=".github/assets/icons/balane-express.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balane-express.md"><b>Balane Express</b></a><br>Write documents and slides in Markdown. Type a list and get a chart. Early access: a beta with a 14-day trial.</td>
-<td width="170">Not yet</td>
-<td width="170">Not yet</td>
+<td width="170"><a href="https://www.balane.app/download/balane-express"><b>Download 0.9.0</b></a><br><sub>Jan 1, 2027</sub></td>
+<td width="170"><a href="https://www.balane.app/download/balane-express-win"><b>Download 0.9.0</b></a><br><sub>Jan 1, 2027</sub></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/balanedisk.png" width="40" height="40" alt=""></td>
@@ -148,11 +148,11 @@ More apps, also for iPhone, Android and the web, are on [balane.app](https://www
 
 <!-- latest:start (written by tools/pages.mjs) -->
 
+- Jan 1, 2027: [Balane Express 0.9.0](https://github.com/JHBalane/Balane-Releases/releases/tag/balane-express-v0.9.0)
 - Dec 5, 2026: [NetMute 2.4.0](https://github.com/JHBalane/Balane-Releases/releases/tag/netmute-v2.4.0)
 - Nov 22, 2026: Balane Office with [Slides 1.0.4](https://github.com/JHBalane/Balane-Releases/releases/tag/balaneslides-v1.0.4), [Docs 1.0.4](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedocs-v1.0.4), [Dialog 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedialog-v1.0.3), [Sheets 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanesheets-v1.0.3), [Content Planner 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanecontent-v1.0.3), [Mail 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanemail-v1.0.3), [Reports 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanereports-v1.0.3), [Forms 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balaneforms-v1.0.3), [Paperwork 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanepaperwork-v1.0.3)
 - Nov 19, 2026: [FlowVisual 1.3.1](https://github.com/JHBalane/Balane-Releases/releases/tag/flowvisual-v1.3.1)
 - Nov 7, 2026: [Chessplosion 1.4.0](https://github.com/JHBalane/Balane-Releases/releases/tag/chessplosion-v1.4.0)
-- Oct 30, 2026: [BalaneDisk 0.2.2](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedisk-v0.2.2)
 
 <!-- latest:end -->
 
