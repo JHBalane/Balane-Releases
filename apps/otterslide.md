@@ -8,7 +8,7 @@
 
 Leap over logs, dive under rocks and challenge your friends downriver.
 
-**[Download 1.1.1 for macOS](https://www.balane.app/download/otterslide)** · **[Download 1.1.1 for Windows](https://www.balane.app/download/otterslide-win)** · [Mac App Store](https://apps.apple.com/app/id6785303491)
+**[Download 1.1.1 for macOS](https://www.balane.app/download/otterslide)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9p2tnb67gs8g)** · [Mac App Store](https://apps.apple.com/app/id6785303491) · [Setup file 1.1.1 for Windows](https://www.balane.app/download/otterslide-win)
 
 The Mac version needs macOS 13.5 or later.
 

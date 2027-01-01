@@ -8,7 +8,7 @@
 
 Play classic 3D chess or throw captured pieces back onto the board.
 
-**[Download 1.4.0 for macOS](https://www.balane.app/download/chessplosion)** · **[Download 1.4.0 for Windows](https://www.balane.app/download/chessplosion-win)** · [Mac App Store](https://apps.apple.com/app/id6797901846) · [Microsoft Store](https://apps.microsoft.com/detail/9nfbr4b97ft5)
+**[Download 1.4.0 for macOS](https://www.balane.app/download/chessplosion)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9nfbr4b97ft5)** · [Mac App Store](https://apps.apple.com/app/id6797901846) · [Setup file 1.4.0 for Windows](https://www.balane.app/download/chessplosion-win)
 
 The Mac version needs macOS 12 or later.
 

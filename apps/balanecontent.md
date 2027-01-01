@@ -8,7 +8,7 @@
 
 Plan posts for social channels, from the idea to the results.
 
-**[Download 1.0.3 for macOS](https://www.balane.app/download/balanecontent)** · [Microsoft Store](https://apps.microsoft.com/detail/9nc8r34hv2j9)
+**[Download 1.0.3 for macOS](https://www.balane.app/download/balanecontent)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9nc8r34hv2j9)**
 
 The Mac version needs macOS 12 or later.
 

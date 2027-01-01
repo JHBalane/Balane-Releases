@@ -8,7 +8,7 @@
 
 Read, annotate and redact PDF files.
 
-**[Download 1.0.3 for macOS](https://www.balane.app/download/balanepaperwork)** · [Microsoft Store](https://apps.microsoft.com/detail/9p4t5gmw6h9p)
+**[Download 1.0.3 for macOS](https://www.balane.app/download/balanepaperwork)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9p4t5gmw6h9p)**
 
 The Mac version needs macOS 12 or later.
 

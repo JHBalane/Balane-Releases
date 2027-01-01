@@ -8,7 +8,7 @@
 
 Load data from CSV, XLSX or SQLite. Compare results in tables and charts.
 
-**[Download 1.0.3 for macOS](https://www.balane.app/download/balanereports)** · [Microsoft Store](https://apps.microsoft.com/detail/9nlgpvwvcz5x)
+**[Download 1.0.3 for macOS](https://www.balane.app/download/balanereports)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9nlgpvwvcz5x)**
 
 The Mac version needs macOS 12 or later.
 

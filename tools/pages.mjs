@@ -7,7 +7,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import {
-  fetchReleases, groupReleases, MAC, newest, readGroups, root, splitNotes, WEB, WINDOWS,
+  fetchReleases, groupReleases, MAC, newest, readGroups, root, splitNotes, storeFirst, WEB, WINDOWS,
 } from "./lib.mjs";
 
 /** Apps that have releases but no entry in apps.json. */
@@ -35,8 +35,14 @@ function macCell(app, list) {
 
 function windowsCell(app, list) {
   const found = newest(list, WINDOWS);
+  const store = storeFirst(app);
+  if (store) {
+    const setup = found && `<br><sub><a href="https://www.balane.app/download/${app.slug}-win">` +
+      `Setup file ${found.release.version}</a></sub>`;
+    return `<a href="${store}"><b>Microsoft Store</b></a>${setup ?? ""}`;
+  }
   if (found) return download(`${app.slug}-win`, found) + storeLink(app.stores, "Microsoft Store");
-  if (app.windows?.startsWith("https://")) return `<a href="${app.windows}">Microsoft Store</a>`;
+  if (app.windows?.startsWith("https://")) return `<a href="${app.windows}"><b>Microsoft Store</b></a>`;
   return app.windows ?? "Not yet";
 }
 
@@ -82,12 +88,17 @@ export function renderLatest(groups, bySlug, count = 5) {
 export function renderPage(app, list = []) {
   const mac = newest(list, MAC);
   const windows = newest(list, WINDOWS);
-  const store = app.windows?.startsWith("https://") ? { "Microsoft Store": app.windows } : {};
-  const stores = Object.entries({ ...app.stores, ...store }).map(([name, url]) => `[${name}](${url})`);
+  const first = storeFirst(app) ?? (app.windows?.startsWith("https://") ? app.windows : undefined);
+  const stores = Object.entries(app.stores ?? {})
+    .filter(([, url]) => url !== first)
+    .map(([name, url]) => `[${name}](${url})`);
+  const setup = windows && `https://www.balane.app/download/${app.slug}-win`;
   const downloads = [
     mac && `**[Download ${mac.release.version} for macOS](https://www.balane.app/download/${app.slug})**`,
-    windows && `**[Download ${windows.release.version} for Windows](https://www.balane.app/download/${app.slug}-win)**`,
+    first && `**[Microsoft Store for Windows](${first})**`,
+    !first && setup && `**[Download ${windows.release.version} for Windows](${setup})**`,
     ...stores,
+    first && setup && `[Setup file ${windows.release.version} for Windows](${setup})`,
   ].filter(Boolean);
   const needs = mac && /macOS [\d.]+ or later/.exec(splitNotes(mac.release.body).download)?.[0];
   const links = [

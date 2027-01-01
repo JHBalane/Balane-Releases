@@ -8,7 +8,7 @@
 
 Read several IMAP accounts in one inbox. Open downloaded messages offline.
 
-**[Download 1.0.3 for macOS](https://www.balane.app/download/balanemail)** · [Microsoft Store](https://apps.microsoft.com/detail/9n5xjhzgdw5v)
+**[Download 1.0.3 for macOS](https://www.balane.app/download/balanemail)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9n5xjhzgdw5v)**
 
 The Mac version needs macOS 12 or later.
 

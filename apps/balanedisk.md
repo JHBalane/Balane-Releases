@@ -8,7 +8,7 @@
 
 Find what takes up disk space and see which processes use memory. You decide what to delete.
 
-**[Download 0.2.2 for macOS](https://www.balane.app/download/balanedisk)** · **[Download 0.2.2 for Windows](https://www.balane.app/download/balanedisk-win)** · [Microsoft Store](https://apps.microsoft.com/detail/9n6zlqnmllh3)
+**[Download 0.2.2 for macOS](https://www.balane.app/download/balanedisk)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9n6zlqnmllh3)** · [Setup file 0.2.2 for Windows](https://www.balane.app/download/balanedisk-win)
 
 The Mac version needs macOS 12 or later.
 

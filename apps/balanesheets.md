@@ -8,7 +8,7 @@
 
 Calculate with over 340 functions. Filter rows and turn results into charts.
 
-**[Download 1.0.3 for macOS](https://www.balane.app/download/balanesheets)** · [Microsoft Store](https://apps.microsoft.com/detail/9p3pzd8m8jb3)
+**[Download 1.0.3 for macOS](https://www.balane.app/download/balanesheets)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9p3pzd8m8jb3)**
 
 The Mac version needs macOS 12 or later.
 

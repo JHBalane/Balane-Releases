@@ -8,7 +8,7 @@
 
 Write letters and reports. Open and save DOCX or ODT.
 
-**[Download 1.0.4 for macOS](https://www.balane.app/download/balanedocs)** · [Microsoft Store](https://apps.microsoft.com/detail/9mxb65h33cfv)
+**[Download 1.0.4 for macOS](https://www.balane.app/download/balanedocs)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9mxb65h33cfv)**
 
 The Mac version needs macOS 12 or later.
 

@@ -69,6 +69,13 @@ export async function fetchReleases() {
 
 export const readGroups = async () => JSON.parse(await readFile(new URL("apps.json", root), "utf8"));
 
+/**
+ * The Microsoft Store page to offer before the setup file: Windows shows no
+ * warning there and the Store updates the app. "setupFirst" in apps.json turns
+ * this off while the Store still has an older version.
+ */
+export const storeFirst = (app) => (app?.setupFirst ? undefined : app?.stores?.["Microsoft Store"]);
+
 /** "26.0" becomes "macOS 26 or later". */
 export const macOS = (version) => `macOS ${version.replace(/\.0$/, "")} or later`;
 

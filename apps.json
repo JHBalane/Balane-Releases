@@ -41,7 +41,8 @@
         "text": "Translate websites, documents and apps. Before each run you see what is new and what it costs.",
         "page": "https://www.shipglobal.dev/en",
         "macos": { "0.9.2": "12" },
-        "stores": { "Microsoft Store": "https://apps.microsoft.com/detail/9n07spfmfxnx" }
+        "stores": { "Microsoft Store": "https://apps.microsoft.com/detail/9n07spfmfxnx" },
+        "setupFirst": true
       },
       {
         "slug": "eyyo",
@@ -139,7 +140,10 @@
         "text": "Leap over logs, dive under rocks and challenge your friends downriver.",
         "page": "https://www.balane.app/en/apps/otterslide",
         "macos": { "1.1.1": "13.5" },
-        "stores": { "Mac App Store": "https://apps.apple.com/app/id6785303491" }
+        "stores": {
+          "Mac App Store": "https://apps.apple.com/app/id6785303491",
+          "Microsoft Store": "https://apps.microsoft.com/detail/9p2tnb67gs8g"
+        }
       }
     ]
   }

@@ -6,7 +6,7 @@
 //
 // Writing needs GITHUB_TOKEN. Everything from the line "## Download" on is replaced.
 import { fileURLToPath } from "node:url";
-import { api, fetchReleases, MAC, macOS, parseTag, readGroups, splitNotes, WINDOWS, WINDOWS_ZIP } from "./lib.mjs";
+import { api, fetchReleases, MAC, macOS, parseTag, readGroups, splitNotes, storeFirst, WINDOWS, WINDOWS_ZIP } from "./lib.mjs";
 
 const size = (bytes) => `${Math.max(1, Math.round(bytes / 1e6))} MB`;
 
@@ -21,7 +21,7 @@ export async function requirement(release, app) {
   return (await response.json()).minimumSystemVersion;
 }
 
-export function renderDownload(assets, minimum) {
+export function renderDownload(assets, minimum, store) {
   const find = (pattern) => assets.find((a) => pattern.test(a.name));
   const [mac, setup, zip] = [MAC, WINDOWS, WINDOWS_ZIP].map(find);
   const needs = [minimum && macOS(minimum), /aarch64/.test(mac?.name) && "Apple Silicon"].filter(Boolean).join(", ");
@@ -29,6 +29,7 @@ export function renderDownload(assets, minimum) {
     `| ${system} | [${asset.name}](${asset.browser_download_url}) | ${size(asset.size)} | ${note} |`;
   const rows = [
     mac && line("macOS", mac, needs),
+    store && `| Windows | [Microsoft Store](${store}) | | Recommended. Newest version, no warning, updates itself |`,
     setup && line("Windows", setup, "Setup file"),
     zip && line("Windows", zip, "ZIP archive, runs without installation"),
   ].filter(Boolean);
@@ -36,7 +37,8 @@ export function renderDownload(assets, minimum) {
   const notes = [];
   // No Windows file is signed yet. Once they are, drop this note for new releases.
   if (setup || zip) {
-    notes.push("Windows warns you because the file is not signed. Choose **More info**, then **Run anyway**. " +
+    notes.push(`Windows warns you because the ${store ? "setup file" : "file"} is not signed. ` +
+      "Choose **More info**, then **Run anyway**. " +
       "Auf Deutsch: **Weitere Informationen**, dann **Trotzdem ausführen**.");
   }
   const others = [];
@@ -60,7 +62,7 @@ async function main() {
   let outdated = 0;
   for (const release of releases) {
     const app = apps.get(parseTag(release.tag_name).slug);
-    const body = withDownload(release.body, renderDownload(release.assets, await requirement(release, app)));
+    const body = withDownload(release.body, renderDownload(release.assets, await requirement(release, app), storeFirst(app)));
     if (body.trim() === (release.body ?? "").replace(/\r\n/g, "\n").trim()) continue;
     outdated++;
     if (check) {

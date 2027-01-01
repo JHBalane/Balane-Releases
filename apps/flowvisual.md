@@ -8,7 +8,7 @@
 
 Simulate a workflow and find bottlenecks. Compare how a change affects time and cost.
 
-**[Download 1.3.1 for macOS](https://www.balane.app/download/flowvisual)** · **[Download 1.2.1 for Windows](https://www.balane.app/download/flowvisual-win)** · [Mac App Store](https://apps.apple.com/us/app/flowvisual-process-simulator/id6762723631) · [Microsoft Store](https://apps.microsoft.com/detail/9p7rdkc5dw4x)
+**[Download 1.3.1 for macOS](https://www.balane.app/download/flowvisual)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9p7rdkc5dw4x)** · [Mac App Store](https://apps.apple.com/us/app/flowvisual-process-simulator/id6762723631) · [Setup file 1.2.1 for Windows](https://www.balane.app/download/flowvisual-win)
 
 The Mac version needs macOS 12 or later.
 

@@ -26,7 +26,7 @@ Each download link gives you the newest version. Click the name of an app to see
 <td width="56"><img src=".github/assets/icons/balanedisk.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balanedisk.md"><b>BalaneDisk</b></a><br>Find what takes up disk space and see which processes use memory. You decide what to delete.</td>
 <td width="170"><a href="https://www.balane.app/download/balanedisk"><b>Download 0.2.2</b></a><br><sub>Oct 30, 2026</sub></td>
-<td width="170"><a href="https://www.balane.app/download/balanedisk-win"><b>Download 0.2.2</b></a><br><sub>Oct 30, 2026</sub><br><sub><a href="https://apps.microsoft.com/detail/9n6zlqnmllh3">Microsoft Store</a></sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9n6zlqnmllh3"><b>Microsoft Store</b></a><br><sub><a href="https://www.balane.app/download/balanedisk-win">Setup file 0.2.2</a></sub></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/windownote.png" width="40" height="40" alt=""></td>
@@ -38,7 +38,7 @@ Each download link gives you the newest version. Click the name of an app to see
 <td width="56"><img src=".github/assets/icons/flowvisual.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/flowvisual.md"><b>FlowVisual</b></a><br>Simulate a workflow and find bottlenecks. Compare how a change affects time and cost.</td>
 <td width="170"><a href="https://www.balane.app/download/flowvisual"><b>Download 1.3.1</b></a><br><sub>Nov 19, 2026</sub><br><sub><a href="https://apps.apple.com/us/app/flowvisual-process-simulator/id6762723631">Mac App Store</a></sub></td>
-<td width="170"><a href="https://www.balane.app/download/flowvisual-win"><b>Download 1.2.1</b></a><br><sub>Sep 8, 2026</sub><br><sub><a href="https://apps.microsoft.com/detail/9p7rdkc5dw4x">Microsoft Store</a></sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9p7rdkc5dw4x"><b>Microsoft Store</b></a><br><sub><a href="https://www.balane.app/download/flowvisual-win">Setup file 1.2.1</a></sub></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/shipglobal.png" width="40" height="40" alt=""></td>
@@ -64,19 +64,19 @@ Office apps without an account. Your files stay on your device. The apps are an 
 <td width="56"><img src=".github/assets/icons/balanedocs.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balanedocs.md"><b>Docs</b></a><br>Write letters and reports. Open and save DOCX or ODT.</td>
 <td width="170"><a href="https://www.balane.app/download/balanedocs"><b>Download 1.0.4</b></a><br><sub>Nov 22, 2026</sub></td>
-<td width="170"><a href="https://apps.microsoft.com/detail/9mxb65h33cfv">Microsoft Store</a></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9mxb65h33cfv"><b>Microsoft Store</b></a></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/balanesheets.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balanesheets.md"><b>Sheets</b></a><br>Calculate with over 340 functions. Filter rows and turn results into charts.</td>
 <td width="170"><a href="https://www.balane.app/download/balanesheets"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
-<td width="170"><a href="https://apps.microsoft.com/detail/9p3pzd8m8jb3">Microsoft Store</a></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9p3pzd8m8jb3"><b>Microsoft Store</b></a></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/balaneslides.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balaneslides.md"><b>Slides</b></a><br>Build slides with templates and charts. Use presenter view during your talk.</td>
 <td width="170"><a href="https://www.balane.app/download/balaneslides"><b>Download 1.0.4</b></a><br><sub>Nov 22, 2026</sub></td>
-<td width="170"><a href="https://apps.microsoft.com/detail/9p8bmxsdxhq1">Microsoft Store</a></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9p8bmxsdxhq1"><b>Microsoft Store</b></a></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/balaneforms.png" width="40" height="40" alt=""></td>
@@ -88,25 +88,25 @@ Office apps without an account. Your files stay on your device. The apps are an 
 <td width="56"><img src=".github/assets/icons/balanereports.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balanereports.md"><b>Reports</b></a><br>Load data from CSV, XLSX or SQLite. Compare results in tables and charts.</td>
 <td width="170"><a href="https://www.balane.app/download/balanereports"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
-<td width="170"><a href="https://apps.microsoft.com/detail/9nlgpvwvcz5x">Microsoft Store</a></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9nlgpvwvcz5x"><b>Microsoft Store</b></a></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/balanemail.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balanemail.md"><b>Mail</b></a><br>Read several IMAP accounts in one inbox. Open downloaded messages offline.</td>
 <td width="170"><a href="https://www.balane.app/download/balanemail"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
-<td width="170"><a href="https://apps.microsoft.com/detail/9n5xjhzgdw5v">Microsoft Store</a></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9n5xjhzgdw5v"><b>Microsoft Store</b></a></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/balanecontent.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balanecontent.md"><b>Content Planner</b></a><br>Plan posts for social channels, from the idea to the results.</td>
 <td width="170"><a href="https://www.balane.app/download/balanecontent"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
-<td width="170"><a href="https://apps.microsoft.com/detail/9nc8r34hv2j9">Microsoft Store</a></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9nc8r34hv2j9"><b>Microsoft Store</b></a></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/balanepaperwork.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balanepaperwork.md"><b>Paperwork</b></a><br>Read, annotate and redact PDF files.</td>
 <td width="170"><a href="https://www.balane.app/download/balanepaperwork"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
-<td width="170"><a href="https://apps.microsoft.com/detail/9p4t5gmw6h9p">Microsoft Store</a></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9p4t5gmw6h9p"><b>Microsoft Store</b></a></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/balanedialog.png" width="40" height="40" alt=""></td>
@@ -124,13 +124,13 @@ Office apps without an account. Your files stay on your device. The apps are an 
 <td width="56"><img src=".github/assets/icons/chessplosion.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/chessplosion.md"><b>Chessplosion</b></a><br>Play classic 3D chess or throw captured pieces back onto the board.</td>
 <td width="170"><a href="https://www.balane.app/download/chessplosion"><b>Download 1.4.0</b></a><br><sub>Nov 7, 2026</sub><br><sub><a href="https://apps.apple.com/app/id6797901846">Mac App Store</a></sub></td>
-<td width="170"><a href="https://www.balane.app/download/chessplosion-win"><b>Download 1.4.0</b></a><br><sub>Nov 7, 2026</sub><br><sub><a href="https://apps.microsoft.com/detail/9nfbr4b97ft5">Microsoft Store</a></sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9nfbr4b97ft5"><b>Microsoft Store</b></a><br><sub><a href="https://www.balane.app/download/chessplosion-win">Setup file 1.4.0</a></sub></td>
 </tr>
 <tr>
 <td width="56"><img src=".github/assets/icons/otterslide.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/otterslide.md"><b>OtterSlide</b></a><br>Leap over logs, dive under rocks and challenge your friends downriver.</td>
 <td width="170"><a href="https://www.balane.app/download/otterslide"><b>Download 1.1.1</b></a><br><sub>Sep 8, 2026</sub><br><sub><a href="https://apps.apple.com/app/id6785303491">Mac App Store</a></sub></td>
-<td width="170"><a href="https://www.balane.app/download/otterslide-win"><b>Download 1.1.1</b></a><br><sub>Sep 8, 2026</sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9p2tnb67gs8g"><b>Microsoft Store</b></a><br><sub><a href="https://www.balane.app/download/otterslide-win">Setup file 1.1.1</a></sub></td>
 </tr>
 </table>
 
@@ -154,13 +154,15 @@ More apps, also for iPhone, Android and the web, are on [balane.app](https://www
 
 On macOS, NetMute, BalaneDisk, WindowNote, Chessplosion, Eyyo, ship global and the Balane Office apps offer updates themselves. For FlowVisual and OtterSlide, download the new version here.
 
-On Windows, run the new setup file. It replaces the installed version. Apps from a store are updated by the store.
+On Windows, the Microsoft Store updates its apps. If you used a setup file, run the new one. It replaces the installed version.
 
 ## First start
 
 Mac apps are signed by Balane and checked by Apple. macOS asks once whether you want to open the app.
 
-The setup files for Windows are not signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**. Apps from the Microsoft Store show no warning.
+On Windows, use the Microsoft Store if it is the first link for your app. Windows shows no warning, and the Store updates the app.
+
+The setup files are for computers that cannot use the Store, and for apps that are not there yet. They are not signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**.
 
 ## Something broken?
 

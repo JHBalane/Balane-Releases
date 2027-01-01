@@ -95,3 +95,16 @@ test("lists every version on the app page, newest first, in English", () => {
   assert.match(page, /needs macOS 12 or later/);
   assert.doesNotMatch(page, /- Neu|\| t/);
 });
+
+test("offers the Microsoft Store before the setup file, unless the Store is behind", () => {
+  const app = { slug: "a", name: "A", text: "", stores: { "Microsoft Store": "https://store/a" } };
+  const bySlug = groupReleases([release("a-v1.0", ["A-1.0-setup.exe"])]);
+  const html = (extra) => renderApps([{ group: "G", apps: [{ ...app, ...extra }] }], bySlug);
+  assert.match(html({}), /<b>Microsoft Store<\/b>.*<sub>.*Setup file 1\.0/);
+  assert.match(html({ setupFirst: true }), /<b>Download 1\.0<\/b>.*<sub>.*Microsoft Store/);
+  const page = renderPage(app, bySlug.get("a"));
+  assert.ok(page.indexOf("Microsoft Store") < page.indexOf("Setup file 1.0"));
+  assert.match(renderDownload([file("A-1.0-setup.exe")], undefined, "https://store/a"),
+    /\[Microsoft Store\]\(https:\/\/store\/a\)[\s\S]*A-1\.0-setup\.exe/);
+  assert.doesNotMatch(renderDownload([file("A-1.0-setup.exe")]), /Microsoft Store/);
+});

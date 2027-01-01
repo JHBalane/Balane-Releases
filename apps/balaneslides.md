@@ -8,7 +8,7 @@
 
 Build slides with templates and charts. Use presenter view during your talk.
 
-**[Download 1.0.4 for macOS](https://www.balane.app/download/balaneslides)** · [Microsoft Store](https://apps.microsoft.com/detail/9p8bmxsdxhq1)
+**[Download 1.0.4 for macOS](https://www.balane.app/download/balaneslides)** · **[Microsoft Store for Windows](https://apps.microsoft.com/detail/9p8bmxsdxhq1)**
 
 The Mac version needs macOS 12 or later.
 
