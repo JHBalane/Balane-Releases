@@ -1,6 +1,6 @@
 name: Check downloads
 
-# Every Monday: does each link lead to the version the pages promise, and does
+# Every Monday: update everything, then check it. Does each link lead to the version the pages promise, and does
 # each release have its download table? A failed run sends an email. Kept apart
 # from update.yml because GitHub pauses scheduled workflows after 60 quiet days,
 # and the pages must not pause.
@@ -13,10 +13,17 @@ permissions:
   contents: read
 
 jobs:
+  update:
+    permissions:
+      contents: write
+    uses: ./.github/workflows/update.yml
   check:
+    needs: update
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - uses: actions/setup-node@v7
         with:
           node-version: 24

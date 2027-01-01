@@ -1,7 +1,8 @@
 name: Update pages
 
 # A new, changed or withdrawn release gets its download table, then README.md
-# and the app pages are written again.
+# and the app pages are written again. GitHub takes this file from the commit a
+# release is tagged on, so releases from before 2027 wait for the Monday run.
 on:
   release:
     types: [published, edited, unpublished, deleted]
@@ -9,6 +10,7 @@ on:
     branches: [main]
     paths: [apps.json, README.md, "apps/**", "tools/**", ".github/workflows/update.yml"]
   workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: write
