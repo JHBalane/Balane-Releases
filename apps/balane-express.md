@@ -30,7 +30,7 @@ The first public version, in early access.
 **Before you start**
 
 - This is a beta. It can have bugs, so keep backups of important documents. Express asks you to confirm this at the first start.
-- Everything is free for 14 days. After that, the export to PDF, ODT and HTML needs a subscription. In early access it costs €19 a year or €2.99 a month, and the price stays as long as your subscription runs.
+- Everything is free for 14 days. After that, the export to PDF, ODT and HTML needs a subscription. In early access it costs €19 a year or €2.99 a month. You can also pay in dollars, pounds, Swiss francs or yen. Express shows the price for your country. The price stays as long as your subscription runs.
 - Writing, saving, presenting and the export as Markdown stay free.
 
 **Windows**
