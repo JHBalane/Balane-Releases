@@ -1,57 +1,14 @@
-// Fills the generated blocks of README.md from apps.json and the releases.
+// Writes README.md and one page per app in apps/, from apps.json and the releases.
 //
-//   node tools/readme.mjs            write README.md
-//   node tools/readme.mjs --check    write nothing, report what is wrong
+//   node tools/pages.mjs            write the pages
+//   node tools/pages.mjs --check    write nothing, report what is wrong
 //
 // No dependencies. GITHUB_TOKEN is optional and only raises the rate limit.
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
-
-const REPO = "JHBalane/Balane-Releases";
-const WEB = `https://github.com/${REPO}`;
-const root = new URL("../", import.meta.url);
-
-const MAC = /\.dmg$/i;
-const WINDOWS = /setup.*\.exe$/i;
-
-/** "netmute-v2.4.0" belongs to netmute, version 2.4.0. */
-export function parseTag(tag) {
-  const match = /^(.+)-v(\d[\w.]*)$/.exec(tag);
-  return match ? { slug: match[1], version: match[2] } : null;
-}
-
-export function compareVersions(a, b) {
-  const [x, y] = [a, b].map((v) => v.split(".").map((n) => parseInt(n, 10) || 0));
-  for (let i = 0; i < Math.max(x.length, y.length); i++) {
-    const difference = (x[i] ?? 0) - (y[i] ?? 0);
-    if (difference) return difference;
-  }
-  return 0;
-}
-
-/** Published releases per app, highest version first. */
-export function groupReleases(releases) {
-  const bySlug = new Map();
-  for (const release of releases) {
-    const tag = parseTag(release.tag_name);
-    if (!tag || release.draft || release.prerelease) continue;
-    const entry = { ...release, ...tag };
-    bySlug.set(tag.slug, [...(bySlug.get(tag.slug) ?? []), entry]);
-  }
-  for (const list of bySlug.values()) {
-    list.sort((a, b) => compareVersions(b.version, a.version));
-  }
-  return bySlug;
-}
-
-/** The newest release that carries a file for this system, and that file. */
-export function newest(list, pattern) {
-  for (const release of list ?? []) {
-    const asset = release.assets.find((a) => pattern.test(a.name));
-    if (asset) return { release, asset };
-  }
-  return null;
-}
+import {
+  fetchReleases, groupReleases, MAC, newest, readGroups, root, splitNotes, WEB, WINDOWS,
+} from "./lib.mjs";
 
 /** Apps that have releases but no entry in apps.json. */
 export function unknownApps(groups, bySlug) {
@@ -85,7 +42,7 @@ function windowsCell(app, list) {
 
 const row = (app, list) => `<tr>
 <td width="56"><img src=".github/assets/icons/${app.slug}.png" width="40" height="40" alt=""></td>
-<td width="430"><a href="${app.page}"><b>${app.name}</b></a><br>${app.text}</td>
+<td width="430"><a href="apps/${app.slug}.md"><b>${app.name}</b></a><br>${app.text}</td>
 <td width="170">${macCell(app, list)}</td>
 <td width="170">${windowsCell(app, list)}</td>
 </tr>`;
@@ -121,6 +78,42 @@ export function renderLatest(groups, bySlug, count = 5) {
     .join("\n");
 }
 
+/** apps/<slug>.md: downloads on top, then what changed in each version. */
+export function renderPage(app, list = []) {
+  const mac = newest(list, MAC);
+  const windows = newest(list, WINDOWS);
+  const store = app.windows?.startsWith("https://") ? { "Microsoft Store": app.windows } : {};
+  const stores = Object.entries({ ...app.stores, ...store }).map(([name, url]) => `[${name}](${url})`);
+  const downloads = [
+    mac && `**[Download ${mac.release.version} for macOS](https://www.balane.app/download/${app.slug})**`,
+    windows && `**[Download ${windows.release.version} for Windows](https://www.balane.app/download/${app.slug}-win)**`,
+    ...stores,
+  ].filter(Boolean);
+  const needs = mac && /macOS [\d.]+ or later/.exec(splitNotes(mac.release.body).download)?.[0];
+  const links = [
+    app.page && `[About ${app.name}](${app.page})`,
+    "[Known bugs](https://www.balane.app/en/status)",
+    `[Support](https://www.balane.app/en/support?app=${app.slug})`,
+  ].filter(Boolean);
+  const versions = list.map((release) => {
+    const { english } = splitNotes(release.body);
+    return `### ${release.version}\n\n${day(release.published_at)} · ` +
+      `[Files and German text](${WEB}/releases/tag/${release.tag_name})\n\n${english}`;
+  });
+  return [
+    "<!-- Written by tools/pages.mjs. Change the release or apps.json, not this file. -->",
+    "[All apps](../README.md)",
+    `<img src="../.github/assets/icons/${app.slug}.png" width="72" height="72" alt="">`,
+    `# ${app.name}`,
+    app.text,
+    downloads.join(" · "),
+    needs && `The Mac version needs ${needs}.`,
+    links.join(" · "),
+    "## Versions",
+    ...versions,
+  ].filter(Boolean).join("\n\n") + "\n";
+}
+
 export function renderVerify(bySlug) {
   const mac = newest(bySlug.get("netmute"), MAC);
   const windows = newest(bySlug.get("balanedisk"), WINDOWS);
@@ -134,20 +127,6 @@ export function fill(text, name, content) {
   const block = new RegExp(`(<!-- ${name}:start[^>]*-->)[\\s\\S]*?(<!-- ${name}:end -->)`);
   if (!block.test(text)) throw new Error(`README.md has no block "${name}"`);
   return text.replace(block, (_, start, end) => `${start}\n\n${content}\n\n${end}`);
-}
-
-async function fetchReleases() {
-  const headers = { Accept: "application/vnd.github+json" };
-  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const all = [];
-  for (let page = 1; ; page++) {
-    const url = `https://api.github.com/repos/${REPO}/releases?per_page=100&page=${page}`;
-    const response = await fetch(url, { headers });
-    if (!response.ok) throw new Error(`GitHub answered ${response.status} for ${url}`);
-    const batch = await response.json();
-    all.push(...batch);
-    if (batch.length < 100) return all;
-  }
 }
 
 /** Follows every download link and compares it with what README.md promises. */
@@ -175,21 +154,31 @@ async function checkLinks(groups, bySlug) {
 }
 
 async function main() {
-  const groups = JSON.parse(await readFile(new URL("apps.json", root), "utf8"));
+  const check = process.argv.includes("--check");
+  const groups = await readGroups();
   const bySlug = groupReleases(await fetchReleases());
-  const readme = new URL("README.md", root);
-  const before = await readFile(readme, "utf8");
-  let after = fill(before, "apps", renderApps(groups, bySlug));
-  after = fill(after, "latest", renderLatest(groups, bySlug));
-  after = fill(after, "verify", renderVerify(bySlug));
+  const readme = await readFile(new URL("README.md", root), "utf8");
+  const pages = new Map();
+  let text = fill(readme, "apps", renderApps(groups, bySlug));
+  text = fill(text, "latest", renderLatest(groups, bySlug));
+  pages.set("README.md", fill(text, "verify", renderVerify(bySlug)));
+  for (const app of groups.flatMap((g) => g.apps)) {
+    pages.set(`apps/${app.slug}.md`, renderPage(app, bySlug.get(app.slug)));
+  }
 
-  if (!process.argv.includes("--check")) {
-    if (after !== before) await writeFile(readme, after);
-    console.log(after === before ? "README.md is up to date" : "README.md updated");
+  const outdated = [];
+  for (const [path, content] of pages) {
+    const before = await readFile(new URL(path, root), "utf8").catch(() => "");
+    if (before !== content) outdated.push(path);
+  }
+  if (!check) {
+    await mkdir(new URL("apps/", root), { recursive: true });
+    for (const path of outdated) await writeFile(new URL(path, root), pages.get(path));
+    console.log(outdated.length ? `Updated ${outdated.join(", ")}` : "All pages are up to date");
     return;
   }
   const problems = await checkLinks(groups, bySlug);
-  if (after !== before) problems.push("README.md is out of date, run node tools/readme.mjs");
+  for (const path of outdated) problems.push(`${path} is out of date, run node tools/pages.mjs`);
   for (const slug of unknownApps(groups, bySlug)) {
     problems.push(`${slug} has releases but is missing in apps.json`);
   }

@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { fill, groupReleases, newest, parseTag, renderApps, renderLatest, unknownApps } from "./readme.mjs";
+import { groupReleases, newest, parseTag, splitNotes } from "./lib.mjs";
+import { fill, renderApps, renderLatest, renderPage, unknownApps } from "./pages.mjs";
+import { renderDownload, withDownload } from "./releases.mjs";
 
 const release = (tag_name, files, extra = {}) => ({
   tag_name, draft: false, prerelease: false, published_at: "2026-11-19T10:00:00Z",
@@ -55,4 +57,41 @@ test("replaces only its own block", () => {
   const text = "a <!-- x:start -->old<!-- x:end --> b";
   assert.equal(fill(text, "x", "$1 new"), "a <!-- x:start -->\n\n$1 new\n\n<!-- x:end --> b");
   assert.throws(() => fill("nothing", "x", ""));
+});
+
+const file = (name) => ({ name, size: 20_400_000, browser_download_url: `https://x/${name}` });
+
+test("splits a release into English, German and downloads", () => {
+  const body = "- One\r\n\r\n## Deutsch\r\n\r\n- Eins\r\n\r\n## Download\r\n\r\n| t |";
+  const notes = splitNotes(body);
+  assert.deepEqual([notes.english, notes.german, notes.download], ["- One", "- Eins", "| t |"]);
+  assert.equal(splitNotes(null).english, "");
+});
+
+test("adds the download table once and keeps the text", () => {
+  const once = withDownload("<ul><li>Neu</li></ul>", "| a |");
+  assert.match(once, /^<ul><li>Neu<\/li><\/ul>\n\n## Download\n\n\| a \|\n$/);
+  assert.equal(withDownload(once, "| a |"), once);
+});
+
+test("offers the installers and never the updater's Mac archive", () => {
+  const table = renderDownload(["A-1.0.dmg", "A-1.0.zip", "A-1.0-win.zip", "A-1.0-setup.exe", "release.json"].map(file), "26.0");
+  assert.match(table, /macOS \| \[A-1\.0\.dmg\].* 20 MB \| macOS 26 or later/);
+  assert.match(table, /\[A-1\.0-setup\.exe\]/);
+  assert.match(table, /\[A-1\.0-win\.zip\]/);
+  assert.doesNotMatch(table, /\[A-1\.0\.zip\]/);
+  assert.match(table, /not signed/);
+});
+
+test("says nothing about Windows when there is no Windows file", () => {
+  assert.doesNotMatch(renderDownload([file("A-1.0.dmg")]), /Windows|undefined/);
+});
+
+test("lists every version on the app page, newest first, in English", () => {
+  const body = "- New\n\n## Deutsch\n\n- Neu\n\n## Download\n\n| t | macOS 12 or later |";
+  const list = groupReleases([release("a-v1.0", [], { body }), release("a-v1.1", ["A-1.1.dmg"], { body })]).get("a");
+  const page = renderPage({ slug: "a", name: "A", text: "T", page: "https://a" }, list);
+  assert.ok(page.indexOf("### 1.1") < page.indexOf("### 1.0"));
+  assert.match(page, /needs macOS 12 or later/);
+  assert.doesNotMatch(page, /- Neu|\| t/);
 });
