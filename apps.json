@@ -11,6 +11,13 @@
         "windows": "Mac only"
       },
       {
+        "slug": "balane-express",
+        "name": "Balane Express",
+        "text": "Write documents and slides in Markdown. Type a list and get a chart. Early access: a beta with a 14-day trial.",
+        "page": "https://www.balane.app/en/apps/balane-express",
+        "macos": { "0.9.0": "12" }
+      },
+      {
         "slug": "balanedisk",
         "name": "BalaneDisk",
         "text": "Find what takes up disk space and see which processes use memory. You decide what to delete.",

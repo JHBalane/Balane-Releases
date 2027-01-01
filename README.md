@@ -23,6 +23,12 @@ Each download link gives you the newest version. Click the name of an app to see
 <td width="170">Mac only</td>
 </tr>
 <tr>
+<td width="56"><img src=".github/assets/icons/balane-express.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="apps/balane-express.md"><b>Balane Express</b></a><br>Write documents and slides in Markdown. Type a list and get a chart. Early access: a beta with a 14-day trial.</td>
+<td width="170">Not yet</td>
+<td width="170">Not yet</td>
+</tr>
+<tr>
 <td width="56"><img src=".github/assets/icons/balanedisk.png" width="40" height="40" alt=""></td>
 <td width="430"><a href="apps/balanedisk.md"><b>BalaneDisk</b></a><br>Find what takes up disk space and see which processes use memory. You decide what to delete.</td>
 <td width="170"><a href="https://www.balane.app/download/balanedisk"><b>Download 0.2.2</b></a><br><sub>Oct 30, 2026</sub></td>
