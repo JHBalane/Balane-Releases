@@ -1,204 +1,181 @@
-<div align="center">
+<a href="https://www.balane.app/en"><img src=".github/assets/header.svg" alt="Balane Releases" width="100%"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/balane-wordmark-white.svg">
-  <img src=".github/assets/balane-wordmark-black.svg" alt="BALANE" width="240">
-</picture>
+# Downloads for Balane desktop apps
 
-<h1>Releases</h1>
+Signed installers for macOS and setup files for Windows, straight from the developer in Munich. This repository holds the downloads, not the source code.
 
-**Official downloads for Balane desktop apps.**<br>
-No source code here. Every release carries the signed installers as files.<br>
-Built in Munich by [Balane](https://www.balane.app).
+[Get the apps](#get-the-apps) · [All versions](https://github.com/JHBalane/Balane-Releases/releases) · [Known bugs](https://www.balane.app/en/status) · [Support](https://www.balane.app/en/support)
 
-[![Total downloads](https://img.shields.io/github/downloads/JHBalane/Balane-Releases/total?style=for-the-badge&label=DOWNLOADS&labelColor=000000&color=00ffff)](https://github.com/JHBalane/Balane-Releases/releases)
-[![Status](https://img.shields.io/badge/STATUS-BUGS_%26_FIXES-00ffff?style=for-the-badge&labelColor=000000)](https://www.balane.app/en/status)
-[![Support](https://img.shields.io/badge/SUPPORT-GET_HELP-00ffff?style=for-the-badge&labelColor=000000)](https://www.balane.app/en/support)
-[![Updates](https://img.shields.io/badge/DOCS-UPDATES-00ffff?style=for-the-badge&labelColor=000000)](https://github.com/JHBalane/Balane-Releases/wiki/Updates-and-Releases)
+## Latest versions
 
-</div>
+<!-- latest:start (written by tools/readme.mjs) -->
 
-## Jump to what you need
+- Dec 5, 2026: [NetMute 2.4.0](https://github.com/JHBalane/Balane-Releases/releases/tag/netmute-v2.4.0)
+- Nov 22, 2026: Balane Office with [Slides 1.0.4](https://github.com/JHBalane/Balane-Releases/releases/tag/balaneslides-v1.0.4), [Docs 1.0.4](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedocs-v1.0.4), [Dialog 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedialog-v1.0.3), [Sheets 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanesheets-v1.0.3), [Content Planner 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanecontent-v1.0.3), [Mail 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanemail-v1.0.3), [Reports 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanereports-v1.0.3), [Forms 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balaneforms-v1.0.3), [Paperwork 1.0.3](https://github.com/JHBalane/Balane-Releases/releases/tag/balanepaperwork-v1.0.3)
+- Nov 19, 2026: [FlowVisual 1.3.1](https://github.com/JHBalane/Balane-Releases/releases/tag/flowvisual-v1.3.1)
+- Nov 7, 2026: [Chessplosion 1.4.0](https://github.com/JHBalane/Balane-Releases/releases/tag/chessplosion-v1.4.0)
+- Oct 30, 2026: [BalaneDisk 0.2.2](https://github.com/JHBalane/Balane-Releases/releases/tag/balanedisk-v0.2.2)
 
-| You want to | Go here |
-| --- | --- |
-| Download an app | [The apps](#the-apps) |
-| Find an older version | [All releases](https://github.com/JHBalane/Balane-Releases/releases) |
-| Know if a bug is already known | [Status page](https://www.balane.app/en/status) |
-| Report a bug | [Support](https://www.balane.app/en/support) |
-| Ask a human | [support@balane.tech](mailto:support@balane.tech) |
-| Understand how updates reach you | [Updates & Releases](https://github.com/JHBalane/Balane-Releases/wiki/Updates-and-Releases) |
-| Check a download is intact | [Verify your download](#verify-your-download) |
+<!-- latest:end -->
 
-## The apps
+## Get the apps
 
-Every download link below always hands you the newest version. No version numbers
-to keep track of, no stale links.
+Each link gives you the newest version.
+
+<!-- apps:start (written by tools/readme.mjs from apps.json) -->
+
+### Tools
 
 <table>
+<tr><th></th><th align="left">App</th><th align="left">macOS</th><th align="left">Windows</th></tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://www.balane.app/en/apps/balanedisk"><img src=".github/assets/balanedisk.png" alt="BalaneDisk"></a>
-
-### BalaneDisk
-
-Finally see what your machine is doing. Every running process as a mark on a
-radar, sorted by origin and by how much it costs you.
-
-[macOS](https://www.balane.app/download/balanedisk) · [Windows](https://www.balane.app/download/balanedisk-win) · [All versions](https://github.com/JHBalane/Balane-Releases/releases?q=balanedisk)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://www.cellalert.app"><img src=".github/assets/cellalert.png" alt="CellAlert"></a>
-
-### CellAlert
-
-Never miss a deadline, straight from your Excel sheet. Dates in cells become
-monitored deadlines with reminders. Excel stays the source of truth.
-
-[macOS](https://www.balane.app/download/cellalert) · [Windows](https://www.balane.app/download/cellalert-win) · [All versions](https://github.com/JHBalane/Balane-Releases/releases?q=cellalert)
-
-</td>
+<td width="56"><img src=".github/assets/icons/netmute.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.netmute.com"><b>NetMute</b></a><br>See which servers your Mac apps contact. Block internet access for each app separately.</td>
+<td width="170"><a href="https://www.balane.app/download/netmute"><b>Download 2.4.0</b></a><br><sub>Dec 5, 2026</sub><br><sub><a href="https://apps.apple.com/app/id6759836552">Mac App Store</a></sub></td>
+<td width="170">Mac only</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://www.balane.app/en/apps/windownote"><img src=".github/assets/windownote.png" alt="WindowNote"></a>
-
-### WindowNote
-
-Notes that belong to a window, not to a notes app. Hit `⌃⌥⌘N` over any window
-and pin a note to it: "migration running, don't close".
-
-[macOS](https://www.balane.app/download/windownote) · [Windows](https://www.balane.app/download/windownote-win) · [All versions](https://github.com/JHBalane/Balane-Releases/releases?q=windownote)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://www.balane.app/en/apps/flowvisual"><img src=".github/assets/flowvisual.png" alt="FlowVisual"></a>
-
-### FlowVisual
-
-Simulate a process, find the bottleneck, prove the fix in euros. Model it from
-elements, watch it run live, let a Monte-Carlo stress test expose the weak spot.
-
-[macOS](https://www.balane.app/download/flowvisual) · [Windows](https://www.balane.app/download/flowvisual-win) · [All versions](https://github.com/JHBalane/Balane-Releases/releases?q=flowvisual)
-
-</td>
+<td width="56"><img src=".github/assets/icons/balanedisk.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.app/en/apps/balanedisk"><b>BalaneDisk</b></a><br>Find what takes up disk space and see which processes use memory. You decide what to delete.</td>
+<td width="170"><a href="https://www.balane.app/download/balanedisk"><b>Download 0.2.2</b></a><br><sub>Oct 30, 2026</sub></td>
+<td width="170"><a href="https://www.balane.app/download/balanedisk-win"><b>Download 0.2.2</b></a><br><sub>Oct 30, 2026</sub><br><sub><a href="https://apps.microsoft.com/detail/9n6zlqnmllh3">Microsoft Store</a></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://www.balane.app/en/apps/chessplosion"><img src=".github/assets/chessplosion.png" alt="Chessplosion"></a>
-
-### Chessplosion
-
-Chess, and whoever captures gets to throw. 3D chess with a second mode you will
-not find anywhere else: capture a piece, then throw it back onto the board.
-
-[macOS](https://www.balane.app/download/chessplosion) · Windows: not yet · [All versions](https://github.com/JHBalane/Balane-Releases/releases?q=chessplosion)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://www.shipglobal.dev/en"><img src=".github/assets/shipglobal.png" alt="ship global"></a>
-
-### ship global
-
-Language files in 64 languages, translated on your own machine. Drop in
-`.strings`, `.xcstrings`, `strings.xml`, JSON or XLIFF, get it back intact.
-
-[macOS](https://www.shipglobal.dev/en/download) · [Windows](https://www.shipglobal.dev/en/download) · [All versions](https://github.com/JHBalane/Balane-Releases/releases?q=shipglobal)
-
-</td>
+<td width="56"><img src=".github/assets/icons/windownote.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.app/en/apps/windownote"><b>WindowNote</b></a><br>Pin a note to an app window. It reappears when you return to that window.</td>
+<td width="170"><a href="https://www.balane.app/download/windownote"><b>Download 0.9.4</b></a><br><sub>Sep 7, 2026</sub></td>
+<td width="170"><a href="https://www.balane.app/download/windownote-win"><b>Download 0.9.4</b></a><br><sub>Sep 7, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://www.balane.app/en/apps/otterslide"><img src=".github/assets/otterslide.png" alt="OtterSlide"></a>
-
-### OtterSlide
-
-An otter, a river, and no end to it. Slide down an endless stream after a friend,
-dodge what the current throws at you, and get further than they did.
-
-[macOS](https://www.balane.app/download/otterslide) · [Windows](https://www.balane.app/download/otterslide-win) · [All versions](https://github.com/JHBalane/Balane-Releases/releases?q=otterslide)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://www.netmute.com"><img src=".github/assets/netmute.png" alt="NetMute"></a>
-
-### NetMute
-
-See where your Mac sends data, and hang up on it. Every outgoing connection is
-tied to the app that made it, tracker domains are flagged, and each app is
-graded on how it actually behaves on the network.
-
-[macOS](https://www.balane.app/download/netmute) · [Mac App Store](https://apps.apple.com/app/id6759836552) · [All versions](https://github.com/JHBalane/Balane-Releases/releases?q=netmute)
-
-</td>
+<td width="56"><img src=".github/assets/icons/flowvisual.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.app/en/apps/flowvisual"><b>FlowVisual</b></a><br>Simulate a workflow and find bottlenecks. Compare how a change affects time and cost.</td>
+<td width="170"><a href="https://www.balane.app/download/flowvisual"><b>Download 1.3.1</b></a><br><sub>Nov 19, 2026</sub><br><sub><a href="https://apps.apple.com/us/app/flowvisual-process-simulator/id6762723631">Mac App Store</a></sub></td>
+<td width="170"><a href="https://www.balane.app/download/flowvisual-win"><b>Download 1.2.1</b></a><br><sub>Sep 8, 2026</sub><br><sub><a href="https://apps.microsoft.com/detail/9p7rdkc5dw4x">Microsoft Store</a></sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-
-<a href="https://www.balane.online/en"><img src=".github/assets/balane-office.png" alt="Balane Office"></a>
-
-### Balane Office
-
-Eight office apps built with AI: documents, spreadsheets, slides, forms, reports,
-mail, a content planner and a PDF tool. Free, no account, your files stay on your
-device. Early version.
-
-macOS: [Docs](https://github.com/JHBalane/Balane-Releases/releases/download/balanedocs-v1.0.0/BalaneDocs-1.0.0.dmg) · [Sheets](https://github.com/JHBalane/Balane-Releases/releases/download/balanesheets-v1.0.0/BalaneSheets-1.0.0.dmg) · [Slides](https://github.com/JHBalane/Balane-Releases/releases/download/balaneslides-v1.0.0/BalaneSlides-1.0.0.dmg) · [Forms](https://github.com/JHBalane/Balane-Releases/releases/download/balaneforms-v1.0.0/BalaneForms-1.0.0.dmg) · [Reports](https://github.com/JHBalane/Balane-Releases/releases/download/balanereports-v1.0.0/BalaneReports-1.0.0.dmg) · [Mail](https://github.com/JHBalane/Balane-Releases/releases/download/balanemail-v1.0.0/BalaneMail-1.0.0.dmg) · [Content Planner](https://github.com/JHBalane/Balane-Releases/releases/download/balanecontent-v1.0.0/BalaneContent-1.0.0.dmg) · [Paperwork](https://github.com/JHBalane/Balane-Releases/releases/download/balanepaperwork-v1.0.0/BalanePaperwork-1.0.0.dmg)
-
-Windows and Android: [Microsoft Store and Google Play](https://www.balane.online/en/download) · [All releases](https://github.com/JHBalane/Balane-Releases/releases)
-
-The Office apps don't update themselves yet. For a new version, download it again from here.
-
-Each Office release also carries `sbom.cdx.json`, a software bill of materials (CycloneDX 1.5) listing every package inside the app with its version and origin. Overview: [Security](https://www.balane.online/en/security).
-
-</td>
+<td width="56"><img src=".github/assets/icons/shipglobal.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.shipglobal.dev/en"><b>ship global</b></a><br>Translate websites, documents and apps. Before each run you see what is new and what it costs.</td>
+<td width="170"><a href="https://www.balane.app/download/shipglobal"><b>Download 0.9.2</b></a><br><sub>Aug 21, 2026</sub></td>
+<td width="170"><a href="https://www.balane.app/download/shipglobal-win"><b>Download 0.9.2</b></a><br><sub>Aug 21, 2026</sub><br><sub><a href="https://apps.microsoft.com/detail/9n07spfmfxnx">Microsoft Store</a></sub></td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/eyyo.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://github.com/JHBalane/Balane-Releases/releases/tag/eyyo-v1.0"><b>Eyyo</b></a><br>A demo. Your Mac notices when you look away or pick up your phone, and tells you.</td>
+<td width="170"><a href="https://www.balane.app/download/eyyo"><b>Download 1.0</b></a><br><sub>Aug 16, 2026</sub></td>
+<td width="170">Mac only</td>
 </tr>
 </table>
 
+### Balane Office
+
+Office apps without an account. Your files stay on your device. The apps are an experiment and not finished, so keep backups. [About Balane Office](https://www.balane.online/en)
+
+<table>
+<tr><th></th><th align="left">App</th><th align="left">macOS</th><th align="left">Windows</th></tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/balanedocs.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.online/en"><b>Docs</b></a><br>Write letters and reports. Open and save DOCX or ODT.</td>
+<td width="170"><a href="https://www.balane.app/download/balanedocs"><b>Download 1.0.4</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9mxb65h33cfv">Microsoft Store</a></td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/balanesheets.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.online/en"><b>Sheets</b></a><br>Calculate with over 340 functions. Filter rows and turn results into charts.</td>
+<td width="170"><a href="https://www.balane.app/download/balanesheets"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9p3pzd8m8jb3">Microsoft Store</a></td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/balaneslides.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.online/en"><b>Slides</b></a><br>Build slides with templates and charts. Use presenter view during your talk.</td>
+<td width="170"><a href="https://www.balane.app/download/balaneslides"><b>Download 1.0.4</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9p8bmxsdxhq1">Microsoft Store</a></td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/balaneforms.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.online/en"><b>Forms</b></a><br>Build forms and collect responses on your device, even offline.</td>
+<td width="170"><a href="https://www.balane.app/download/balaneforms"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="170">Not yet</td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/balanereports.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.online/en"><b>Reports</b></a><br>Load data from CSV, XLSX or SQLite. Compare results in tables and charts.</td>
+<td width="170"><a href="https://www.balane.app/download/balanereports"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9nlgpvwvcz5x">Microsoft Store</a></td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/balanemail.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.online/en"><b>Mail</b></a><br>Read several IMAP accounts in one inbox. Open downloaded messages offline.</td>
+<td width="170"><a href="https://www.balane.app/download/balanemail"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9n5xjhzgdw5v">Microsoft Store</a></td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/balanecontent.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.online/en"><b>Content Planner</b></a><br>Plan posts for social channels, from the idea to the results.</td>
+<td width="170"><a href="https://www.balane.app/download/balanecontent"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9nc8r34hv2j9">Microsoft Store</a></td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/balanepaperwork.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.online/en"><b>Paperwork</b></a><br>Read, annotate and redact PDF files.</td>
+<td width="170"><a href="https://www.balane.app/download/balanepaperwork"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="170"><a href="https://apps.microsoft.com/detail/9p4t5gmw6h9p">Microsoft Store</a></td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/balanedialog.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.online/en"><b>Dialog</b></a><br>Invite your team to an encrypted chat with a QR code. You can join without an account.</td>
+<td width="170"><a href="https://www.balane.app/download/balanedialog"><b>Download 1.0.3</b></a><br><sub>Nov 22, 2026</sub></td>
+<td width="170">Not yet</td>
+</tr>
+</table>
+
+### Games
+
+<table>
+<tr><th></th><th align="left">App</th><th align="left">macOS</th><th align="left">Windows</th></tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/chessplosion.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.app/en/apps/chessplosion"><b>Chessplosion</b></a><br>Play classic 3D chess or throw captured pieces back onto the board.</td>
+<td width="170"><a href="https://www.balane.app/download/chessplosion"><b>Download 1.4.0</b></a><br><sub>Nov 7, 2026</sub><br><sub><a href="https://apps.apple.com/app/id6797901846">Mac App Store</a></sub></td>
+<td width="170"><a href="https://www.balane.app/download/chessplosion-win"><b>Download 1.4.0</b></a><br><sub>Nov 7, 2026</sub><br><sub><a href="https://apps.microsoft.com/detail/9nfbr4b97ft5">Microsoft Store</a></sub></td>
+</tr>
+<tr>
+<td width="56"><img src=".github/assets/icons/otterslide.png" width="40" height="40" alt=""></td>
+<td width="430"><a href="https://www.balane.app/en/apps/otterslide"><b>OtterSlide</b></a><br>Leap over logs, dive under rocks and challenge your friends downriver.</td>
+<td width="170"><a href="https://www.balane.app/download/otterslide"><b>Download 1.1.1</b></a><br><sub>Sep 8, 2026</sub><br><sub><a href="https://apps.apple.com/app/id6785303491">Mac App Store</a></sub></td>
+<td width="170"><a href="https://www.balane.app/download/otterslide-win"><b>Download 1.1.1</b></a><br><sub>Sep 8, 2026</sub></td>
+</tr>
+</table>
+
+<!-- apps:end -->
+
+More apps, also for iPhone, Android and the web, are on [balane.app](https://www.balane.app/en).
+
 ## Updates
 
-You download once. After that the app updates itself: on macOS through Sparkle,
-in `ship global` through Tauri's own updater. Both check this repository
-directly, so a new release is available to you the moment it is published.
+On macOS, NetMute, BalaneDisk, WindowNote, Chessplosion, Eyyo, ship global and the Balane Office apps offer updates themselves. For FlowVisual and OtterSlide, download the new version here.
 
-The full mechanics, including how to turn updates off, are in
-[Updates & Releases](https://github.com/JHBalane/Balane-Releases/wiki/Updates-and-Releases).
+On Windows, run the new setup file. It replaces the installed version. Apps from a store are updated by the store. More in [Updates and Releases](https://github.com/JHBalane/Balane-Releases/wiki/Updates-and-Releases).
 
 ## Something broken?
 
-Report it through [Support](https://www.balane.app/en/support) (German:
-[Support](https://www.balane.app/de/support)) or by mail to
-<support@balane.tech>. That is the one channel we watch, so nothing gets lost.
-GitHub issues here are opened by us from those reports.
+1. Look at the [status page](https://www.balane.app/en/status). It lists every known bug and how far the fix is.
+2. Not there? Write to [Support](https://www.balane.app/en/support) ([Deutsch](https://www.balane.app/de/support)) or to <support@balane.tech>.
 
-Every reported bug is then tracked in the open, from *reported* through
-*in progress* to *fixed*:
-
-- [Issues in this repository](https://github.com/JHBalane/Balane-Releases/issues) is the raw list.
-- [The status page](https://www.balane.app/en/status) is the same data, sorted by app.
-
-Before you write, check whether it is already there. If it is not,
-[Getting Help](https://github.com/JHBalane/Balane-Releases/wiki/Getting-Help)
-explains what to include so the bug can actually be fixed.
+We open the public [issue](https://github.com/JHBalane/Balane-Releases/issues) for you, so you can follow the fix.
 
 ## Verify your download
 
-Every release lists the SHA-256 sum of each file in its release notes (Office
-releases also ship an SBOM, `sbom.cdx.json`). Compare after downloading:
+GitHub shows a SHA-256 sum next to each file on its release page. Compare it with your file:
+
+<!-- verify:start (written by tools/readme.mjs) -->
 
 ```bash
-shasum -a 256 FlowVisual-1.2.0.dmg                     # macOS
-certutil -hashfile FlowVisual-Setup-1.2.0.exe SHA256   # Windows
+shasum -a 256 NetMute-2.4.0.dmg                      # macOS
+certutil -hashfile BalaneDisk-0.2.2-setup.exe SHA256   # Windows
 ```
 
-If the sum does not match the release notes, do not run the file. Tell us at
-[Support](https://www.balane.app/en/support).
+<!-- verify:end -->
+
+If the sums differ, do not open the file. Tell [Support](https://www.balane.app/en/support).
+
+Balane Office releases also carry `sbom.cdx.json`, a list of every package inside the app. More on [security](https://www.balane.online/en/security).

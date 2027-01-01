@@ -1,0 +1,143 @@
+[
+  {
+    "group": "Tools",
+    "apps": [
+      {
+        "slug": "netmute",
+        "name": "NetMute",
+        "text": "See which servers your Mac apps contact. Block internet access for each app separately.",
+        "page": "https://www.netmute.com",
+        "stores": { "Mac App Store": "https://apps.apple.com/app/id6759836552" },
+        "windows": "Mac only"
+      },
+      {
+        "slug": "balanedisk",
+        "name": "BalaneDisk",
+        "text": "Find what takes up disk space and see which processes use memory. You decide what to delete.",
+        "page": "https://www.balane.app/en/apps/balanedisk",
+        "stores": { "Microsoft Store": "https://apps.microsoft.com/detail/9n6zlqnmllh3" }
+      },
+      {
+        "slug": "windownote",
+        "name": "WindowNote",
+        "text": "Pin a note to an app window. It reappears when you return to that window.",
+        "page": "https://www.balane.app/en/apps/windownote"
+      },
+      {
+        "slug": "flowvisual",
+        "name": "FlowVisual",
+        "text": "Simulate a workflow and find bottlenecks. Compare how a change affects time and cost.",
+        "page": "https://www.balane.app/en/apps/flowvisual",
+        "stores": {
+          "Mac App Store": "https://apps.apple.com/us/app/flowvisual-process-simulator/id6762723631",
+          "Microsoft Store": "https://apps.microsoft.com/detail/9p7rdkc5dw4x"
+        }
+      },
+      {
+        "slug": "shipglobal",
+        "name": "ship global",
+        "text": "Translate websites, documents and apps. Before each run you see what is new and what it costs.",
+        "page": "https://www.shipglobal.dev/en",
+        "stores": { "Microsoft Store": "https://apps.microsoft.com/detail/9n07spfmfxnx" }
+      },
+      {
+        "slug": "eyyo",
+        "name": "Eyyo",
+        "text": "A demo. Your Mac notices when you look away or pick up your phone, and tells you.",
+        "page": "https://github.com/JHBalane/Balane-Releases/releases/tag/eyyo-v1.0",
+        "windows": "Mac only"
+      }
+    ]
+  },
+  {
+    "group": "Balane Office",
+    "intro": "Office apps without an account. Your files stay on your device. The apps are an experiment and not finished, so keep backups. [About Balane Office](https://www.balane.online/en)",
+    "apps": [
+      {
+        "slug": "balanedocs",
+        "name": "Docs",
+        "text": "Write letters and reports. Open and save DOCX or ODT.",
+        "page": "https://www.balane.online/en",
+        "windows": "https://apps.microsoft.com/detail/9mxb65h33cfv"
+      },
+      {
+        "slug": "balanesheets",
+        "name": "Sheets",
+        "text": "Calculate with over 340 functions. Filter rows and turn results into charts.",
+        "page": "https://www.balane.online/en",
+        "windows": "https://apps.microsoft.com/detail/9p3pzd8m8jb3"
+      },
+      {
+        "slug": "balaneslides",
+        "name": "Slides",
+        "text": "Build slides with templates and charts. Use presenter view during your talk.",
+        "page": "https://www.balane.online/en",
+        "windows": "https://apps.microsoft.com/detail/9p8bmxsdxhq1"
+      },
+      {
+        "slug": "balaneforms",
+        "name": "Forms",
+        "text": "Build forms and collect responses on your device, even offline.",
+        "page": "https://www.balane.online/en",
+        "windows": "Not yet"
+      },
+      {
+        "slug": "balanereports",
+        "name": "Reports",
+        "text": "Load data from CSV, XLSX or SQLite. Compare results in tables and charts.",
+        "page": "https://www.balane.online/en",
+        "windows": "https://apps.microsoft.com/detail/9nlgpvwvcz5x"
+      },
+      {
+        "slug": "balanemail",
+        "name": "Mail",
+        "text": "Read several IMAP accounts in one inbox. Open downloaded messages offline.",
+        "page": "https://www.balane.online/en",
+        "windows": "https://apps.microsoft.com/detail/9n5xjhzgdw5v"
+      },
+      {
+        "slug": "balanecontent",
+        "name": "Content Planner",
+        "text": "Plan posts for social channels, from the idea to the results.",
+        "page": "https://www.balane.online/en",
+        "windows": "https://apps.microsoft.com/detail/9nc8r34hv2j9"
+      },
+      {
+        "slug": "balanepaperwork",
+        "name": "Paperwork",
+        "text": "Read, annotate and redact PDF files.",
+        "page": "https://www.balane.online/en",
+        "windows": "https://apps.microsoft.com/detail/9p4t5gmw6h9p"
+      },
+      {
+        "slug": "balanedialog",
+        "name": "Dialog",
+        "text": "Invite your team to an encrypted chat with a QR code. You can join without an account.",
+        "page": "https://www.balane.online/en",
+        "windows": "Not yet"
+      }
+    ]
+  },
+  {
+    "group": "Games",
+    "apps": [
+      {
+        "slug": "chessplosion",
+        "name": "Chessplosion",
+        "text": "Play classic 3D chess or throw captured pieces back onto the board.",
+        "page": "https://www.balane.app/en/apps/chessplosion",
+        "stores": {
+          "Mac App Store": "https://apps.apple.com/app/id6797901846",
+          "Microsoft Store": "https://apps.microsoft.com/detail/9nfbr4b97ft5"
+        }
+      },
+      {
+        "slug": "otterslide",
+        "name": "OtterSlide",
+        "text": "Leap over logs, dive under rocks and challenge your friends downriver.",
+        "page": "https://www.balane.app/en/apps/otterslide",
+        "stores": { "Mac App Store": "https://apps.apple.com/app/id6785303491" }
+      }
+    ]
+  }
+]
